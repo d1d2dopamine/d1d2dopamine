@@ -1,1 +1,114 @@
-[]
+[
+  {
+    "id": "a-commit",
+    "tier": 1,
+    "desc": "One of my commit sha starts with \"a\".",
+    "body": "- <a href=\"https://github.com/d1d2dopamine/allostatic-sprint-hypothesis/commit/a6f0a7def1c10168eb1f03a37314bf935bc93931\"><strong>a</strong>6f0a7def1c10168eb1f03a37314bf935bc93931</a>",
+    "image": "https://my-badges.github.io/my-badges/a-commit.png"
+  },
+  {
+    "id": "ab-commit",
+    "tier": 2,
+    "desc": "One of my commit sha starts with \"ab\".",
+    "body": "- <a href=\"https://github.com/d1d2dopamine/MVS-analyzer/commit/ab6070b0ba7b0ecbcbdcd410df903dbbd9187540\"><strong>ab</strong>6070b0ba7b0ecbcbdcd410df903dbbd9187540</a>",
+    "image": "https://my-badges.github.io/my-badges/ab-commit.png"
+  },
+  {
+    "id": "chore-commit",
+    "tier": 0,
+    "desc": "I did a little housekeeping! 🧹",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/9d7b3d4fbda0aac02a218e80bb7ead501ff63019\">9d7b3d4</a>: chore(kyorin): use black placeholder icon and broaden docs to all Android phones",
+    "image": "https://my-badges.github.io/my-badges/chore-commit.png"
+  },
+  {
+    "id": "dead-commit",
+    "tier": 0,
+    "desc": "I pushed a commit with \"dead\" once.",
+    "body": "- <a href=\"https://github.com/d1d2dopamine/ikna/commit/e36ae0c1c0ec2fee3d2774e93ecdeada8d6f897d\">e36ae0c1c0ec2fee3d2774e93ec<strong>dead</strong>a8d6f897d</a>",
+    "image": "https://my-badges.github.io/my-badges/dead-commit.png"
+  },
+  {
+    "id": "epic-commit",
+    "tier": 0,
+    "desc": "I made an epic commit with a message over 500 chars.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/684ddb199f4f239e2d0ff184974580019d37bf26\">684ddb1</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/981709fb1428df0a9b1a1ca52c50915180d83f1b\">981709f</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/2667801355fb7038470088ac9242eae1a4629d87\">2667801</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/63a33ba292beff407a270aaa6c09bef093aad8d4\">63a33ba</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/2ff619ae9a4223f003d5db0a9dceefdd8118a693\">2ff619a</a>",
+    "image": "https://my-badges.github.io/my-badges/epic-commit.png"
+  },
+  {
+    "id": "favorite-word",
+    "tier": 0,
+    "desc": "My favorite word is \"add\".",
+    "body": "My favorite commit message words are:\n\n1. add (used 173 times)\n2. press (used 146 times)\n3. upload (used 105 times)\n4. files (used 101 times)\n5. via (used 101 times)",
+    "image": "https://my-badges.github.io/my-badges/favorite-word.png"
+  },
+  {
+    "id": "fix-2",
+    "tier": 1,
+    "desc": "I did 2 sequential fixes.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/58e375d21eb2acfdb6de41b84c1ad6a2d34572b0\">58e375d</a>: fix(touch): run sorting on the Android input path and stop on menu changes\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/cb546a096e204edf2fb655310b522b986758f996\">cb546a0</a>: fix(android): track rolling builds by channel and require signing to publish",
+    "image": "https://my-badges.github.io/my-badges/fix-2.png"
+  },
+  {
+    "id": "fix-3",
+    "tier": 2,
+    "desc": "I did 3 sequential fixes.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/90875c595b171fb76f0968d832a5c9c517ce390d\">90875c5</a>: fix(touch): pace inventory sorting and stop on input or state divergence\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/49f42d1293b1ef5d77b48aca43b6da5614aea58e\">49f42d1</a>: fix(android): fix Vec3 distance_squared, GameModeCommonGameExt1 import, and PanelAction::Sort match\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/808f3a7af17947bd4f7d6742650d3695f841ec70\">808f3a7</a>: fix(android): cover Page::KyorinMods in screen_id and fix Input::Swap path",
+    "image": "https://my-badges.github.io/my-badges/fix-3.png"
+  },
+  {
+    "id": "fix-4",
+    "tier": 3,
+    "desc": "I did 4 sequential fixes.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/b43aac7008609aa4c72df983f979f6248534b04b\">b43aac7</a>: fix(ui,perf): stop double stats loads, debounce deck rename, memoize catalog and stats UI, and sync catalog lazy contract\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/334cf213b343762e7edbb3156b6404f467889007\">334cf21</a>: fix(audio,data): eliminate Android AudioTrack idle underrun, fix nanoTime debounce, batch SessionReader SQL IN, and optimize repo queries\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/d961b41cc90566612bb1b466ac4083e115ea74f7\">d961b41</a>: fix(ui,perf): clear desktop title bar across all panes, memoize Android session cards, and sync first-study contract\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/3707c96871cad6e583ba6c0485ffb86eca3f3096\">3707c96</a>: fix(desktop,session): eliminate phantom click loops, fix fullscreen header overlap, and optimize study pane",
+    "image": "https://my-badges.github.io/my-badges/fix-4.png"
+  },
+  {
+    "id": "mass-delete-commit",
+    "tier": 1,
+    "desc": "When I delete code, I delete a lot.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/vespian/commit/4369713094140d7d63453f700ae82a43baa9ded2\">4369713</a>",
+    "image": "https://my-badges.github.io/my-badges/mass-delete-commit.png"
+  },
+  {
+    "id": "programmers-day",
+    "tier": 0,
+    "desc": "Happy Programmers Day! I committed on a 256 Day of Year!",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/34c30a2ea81dcf542119164042ec6065b2c60e09\">34c30a2</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/8d2c08452b00a14e6f9213a47b4316b8455451db\">8d2c084</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/7bcac437b9d21d4d21bb730430bb7df744168348\">7bcac43</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/4008502d4be5230ea24a85a6298a6c2e07688989\">4008502</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/9077a499cd1d6e145fe22da03188e8024fb394db\">9077a49</a>",
+    "image": "https://my-badges.github.io/my-badges/programmers-day.png"
+  },
+  {
+    "id": "self-star",
+    "tier": 0,
+    "desc": "I've starred 9 my own repositories.",
+    "body": "- <a href=\"https://github.com/d1d2dopamine/allostatic-sprint-hypothesis\">d1d2dopamine/allostatic-sprint-hypothesis</a>\n- <a href=\"https://github.com/d1d2dopamine/d1d2dopamine\">d1d2dopamine/d1d2dopamine</a>\n- <a href=\"https://github.com/d1d2dopamine/MVS-analyzer\">d1d2dopamine/MVS-analyzer</a>\n- <a href=\"https://github.com/d1d2dopamine/vespian\">d1d2dopamine/vespian</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna\">d1d2dopamine/ikna</a>\n- <a href=\"https://github.com/d1d2dopamine/Gitctap\">d1d2dopamine/Gitctap</a>\n- <a href=\"https://github.com/d1d2dopamine/trial3lib\">d1d2dopamine/trial3lib</a>\n- <a href=\"https://github.com/d1d2dopamine/dopaminergic-state-control\">d1d2dopamine/dopaminergic-state-control</a>\n- <a href=\"https://github.com/d1d2dopamine/kyorin\">d1d2dopamine/kyorin</a>",
+    "image": "https://my-badges.github.io/my-badges/self-star.png"
+  },
+  {
+    "id": "sleepy-coder",
+    "tier": 0,
+    "desc": "I am a sleepy coder.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/4870ca3adacb2ce53cfbddb1c3345673e98875ce\">4870ca3</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/bb5511b8ca55527a297d5e3f85526422882e3ce3\">bb5511b</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/2667801355fb7038470088ac9242eae1a4629d87\">2667801</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/727d618bc085d40e1aae18035e5e1fe7fe2e598e\">727d618</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/5a20badb472b9be02c76a6c1b20c44f41ba6e7a9\">5a20bad</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/a962ab921455a942c50105e775682f593b59fca2\">a962ab9</a>",
+    "image": "https://my-badges.github.io/my-badges/sleepy-coder.png"
+  },
+  {
+    "id": "morning-commits",
+    "tier": 0,
+    "desc": "I commit in the morning.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/684ddb199f4f239e2d0ff184974580019d37bf26\">684ddb1</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/981709fb1428df0a9b1a1ca52c50915180d83f1b\">981709f</a>\n- <a href=\"https://github.com/d1d2dopamine/d1d2dopamine.github.io/commit/cc4cffe14f6b997a08d7ecb891ac9b5c4f415baf\">cc4cffe</a>\n- <a href=\"https://github.com/d1d2dopamine/allostatic-sprint-hypothesis/commit/59bf24287d395915f054f76f6c12967b796c57cb\">59bf242</a>\n- <a href=\"https://github.com/d1d2dopamine/allostatic-sprint-hypothesis/commit/10c06c6c92f61a923d313e8d5b1aa0c7e2434d13\">10c06c6</a>\n- <a href=\"https://github.com/d1d2dopamine/d1d2dopamine.github.io/commit/0add6cc9259047df076f34e693b127c3945d3b78\">0add6cc</a>",
+    "image": "https://my-badges.github.io/my-badges/morning-commits.png"
+  },
+  {
+    "id": "evening-commits",
+    "tier": 0,
+    "desc": "I commit in the evening.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/4867d8657e1237366c14bbaefdc28bd2225a7c13\">4867d86</a>\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/ce5c8147de4283c37e0793a87df74c1de91962b4\">ce5c814</a>\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/5f6eab852fe71fb6df845c64111b6aeaf4ce68df\">5f6eab8</a>\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/d3b2ac3466f5ba0f97fd891cdf597430cd84251a\">d3b2ac3</a>\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/c831618f811dce612caf4d5a6764880ffb73cc79\">c831618</a>\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/28544ae884fcef56614ae809d1a77996d4bbf552\">28544ae</a>",
+    "image": "https://my-badges.github.io/my-badges/evening-commits.png"
+  },
+  {
+    "id": "midnight-commits",
+    "tier": 0,
+    "desc": "I commit at midnight.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/vespian/commit/b706a2189e96208a2e0baa5fb8043f3b8d84878d\">b706a21</a>\n- <a href=\"https://github.com/d1d2dopamine/d1d2dopamine.github.io/commit/bcf62f5c28f929c3e32ffd7639f09630870b3eed\">bcf62f5</a>",
+    "image": "https://my-badges.github.io/my-badges/midnight-commits.png"
+  }
+]
