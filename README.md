@@ -14,6 +14,7 @@ I study neuroscience independently and build applications and research tools aro
 </p>
 
 <!-- my-badges start -->
+
 <!-- my-badges end -->
 
 ## How I work
