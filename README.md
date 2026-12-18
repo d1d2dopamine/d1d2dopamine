@@ -1,5 +1,5 @@
 <!-- STATS:START -->
-![public repos](https://img.shields.io/badge/public_repos-11-3a3a3a?style=flat-square) ![followers](https://img.shields.io/badge/followers-2-3a3a3a?style=flat-square) ![longest streak (365d)](https://img.shields.io/badge/longest_streak_%28365d%29-18d-3a3a3a?style=flat-square) ![last push](https://img.shields.io/badge/last_push-2026--12--15-3a3a3a?style=flat-square)
+![public repos](https://img.shields.io/badge/public_repos-11-3a3a3a?style=flat-square) ![followers](https://img.shields.io/badge/followers-2-3a3a3a?style=flat-square) ![longest streak (365d)](https://img.shields.io/badge/longest_streak_%28365d%29-18d-3a3a3a?style=flat-square) ![last push](https://img.shields.io/badge/last_push-2026--12--18-3a3a3a?style=flat-square)
 <!-- STATS:END -->
 
 <p>
