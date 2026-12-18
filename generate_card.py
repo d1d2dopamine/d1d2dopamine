@@ -1,45 +1,27 @@
 #!/usr/bin/env python3
 """
-Updates the live-stats badge row in README.md for a GitHub profile.
+Updates the longest-streak SVG badge and README stats block for a GitHub profile.
 
 Live mode (used by the GitHub Action): reads GITHUB_TOKEN + GH_USERNAME env
-vars, pulls public profile + contribution data from the GitHub API, builds
-a row of shields.io flat-square badges (visually identical to the other
-badges already in the README), and rewrites the section of README.md
-between the STATS:START / STATS:END markers.
+vars, pulls the 365-day contribution calendar from the GitHub GraphQL API,
+generates assets/badges/streak.svg matching assets/badges/gemini.svg, and
+rewrites the section of README.md between STATS:START / STATS:END markers.
 
-Offline/preview mode (used for local iteration, e.g. in a sandbox):
-run with --preview to skip all network calls and use fixed sample data.
-
-Usage:
-    python3 generate_card.py --preview                # local preview, no network
-    GITHUB_TOKEN=... GH_USERNAME=... python3 generate_card.py   # live, in Actions
+Offline/preview mode:
+    python3 generate_card.py --preview
 """
 import argparse
 from datetime import datetime, time, timedelta, timezone
 import json
 import os
+from pathlib import Path
 import sys
-import urllib.parse
 import urllib.request
 
 API_ROOT = "https://api.github.com"
-BADGE_COLOR = "3a3a3a"
 START_MARKER = "<!-- STATS:START -->"
 END_MARKER = "<!-- STATS:END -->"
-
-
-def _get(url, token):
-    req = urllib.request.Request(
-        url,
-        headers={
-            "Authorization": "Bearer " + token,
-            "Accept": "application/vnd.github+json",
-            "User-Agent": "profile-dashboard-script",
-        },
-    )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+DEFAULT_BADGE_PATH = "assets/badges/streak.svg"
 
 
 def _graphql(query, variables, token):
@@ -76,10 +58,6 @@ def fetch_live_stats(username, token, now=None):
     now = now.astimezone(timezone.utc)
     first_day = now.date() - timedelta(days=364)
     start = datetime.combine(first_day, time.min, tzinfo=timezone.utc)
-    user = _get(API_ROOT + "/users/" + username, token)
-    repos = _get(API_ROOT + "/users/" + username + "/repos?sort=pushed&direction=desc&per_page=1", token)
-    pushed_at = repos[0].get("pushed_at") if repos else None
-    last_push = pushed_at[:10] if pushed_at else "n/a"
 
     query = """
     query($login: String!, $from: DateTime!, $to: DateTime!) {
@@ -115,53 +93,60 @@ def fetch_live_stats(username, token, now=None):
     streak = longest_streak(days) if days else 0
 
     return {
-        "PUBLIC_REPOS": user.get("public_repos", 0),
-        "FOLLOWERS": user.get("followers", 0),
         "LONGEST_STREAK": streak,
-        "LAST_PUSH": last_push,
     }
 
 
 def sample_stats():
     return {
-        "PUBLIC_REPOS": 2,
-        "FOLLOWERS": 4,
-        "LONGEST_STREAK": 11,
-        "LAST_PUSH": "2026-07-10",
+        "LONGEST_STREAK": 18,
     }
 
 
-def _escape_badge_part(part):
-    # shields.io uses "-" as the field delimiter, so any literal "-" inside
-    # a label/value must be doubled, and spaces become underscores.
-    part = part.replace("-", "--").replace(" ", "_")
-    return urllib.parse.quote(part)
+def render_streak_svg(streak_days):
+    days = int(streak_days)
+    if days < 0:
+        raise ValueError("Longest streak must be non-negative.")
+    value = f"{days}d"
+    value_width = max(34, len(value) * 8 + 18)
+    label_width = 104
+    total_width = label_width + 1 + value_width
+    value_x = label_width + 1 + value_width / 2
+
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{total_width}" height="32" '
+        f'viewBox="0 0 {total_width} 32" role="img" aria-label="longest streak: {value}">\n'
+        f"  <title>longest streak (365d): {value}</title>\n"
+        f'  <rect x="0" y="0" width="{total_width}" height="32" rx="0" fill="#111318"/>\n'
+        f'  <rect x="{label_width}" y="8" width="1" height="16" fill="#2A2F3A"/>\n'
+        f'  <g font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Helvetica, Arial, sans-serif" '
+        f'text-anchor="middle">\n'
+        f'    <text x="{label_width / 2:g}" y="16" dy="0.35em" font-size="11.5" font-weight="500" '
+        f'letter-spacing="0.02em" fill="#9AA3B2">longest streak</text>\n'
+        f'    <text x="{value_x:g}" y="16" dy="0.35em" font-size="12.5" font-weight="700" '
+        f'fill="#F4F6FA">{value}</text>\n'
+        f"  </g>\n"
+        f"</svg>\n"
+    )
 
 
-def _badge_url(label, value):
-    label_part = _escape_badge_part(label)
-    value_part = _escape_badge_part(value)
-    url = "https://img.shields.io/badge/"
-    url += label_part + "-" + value_part + "-" + BADGE_COLOR
-    url += "?style=flat-square"
-    return url
+def write_streak_badge(badge_path, stats):
+    path = Path(badge_path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(render_streak_svg(stats["LONGEST_STREAK"]), encoding="utf-8", newline="\n")
+    print("updated " + str(path))
 
 
-def build_badges_line(stats):
-    fields = [
-        ("public repos", str(stats["PUBLIC_REPOS"])),
-        ("followers", str(stats["FOLLOWERS"])),
-        ("longest streak (365d)", str(stats["LONGEST_STREAK"]) + "d"),
-        ("last push", str(stats["LAST_PUSH"])),
-    ]
-    parts = []
-    for label, value in fields:
-        parts.append("![" + label + "](" + _badge_url(label, value) + ")")
-    badges = " ".join(parts)
-    return START_MARKER + "\n" + badges + "\n" + END_MARKER
+def build_badges_line(stats, badge_href="./assets/badges/streak.svg"):
+    value = f'{int(stats["LONGEST_STREAK"])}d'
+    img = (
+        f'  <img src="{badge_href}" alt="longest streak: {value}" '
+        f'title="longest streak (365d): {value}" height="32">'
+    )
+    return START_MARKER + "\n" + img + "\n" + END_MARKER
 
 
-def update_readme(readme_path, stats):
+def update_readme(readme_path, stats, badge_href="./assets/badges/streak.svg"):
     with open(readme_path, "r", encoding="utf-8") as f:
         content = f.read()
 
@@ -174,9 +159,9 @@ def update_readme(readme_path, stats):
 
     before = content[:start_pos]
     after = content[end_pos + len(END_MARKER):]
-    new_content = before + build_badges_line(stats) + after
+    new_content = before + build_badges_line(stats, badge_href=badge_href) + after
 
-    with open(readme_path, "w", encoding="utf-8") as f:
+    with open(readme_path, "w", encoding="utf-8", newline="\n") as f:
         f.write(new_content)
     print("updated " + str(readme_path))
 
@@ -185,6 +170,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--preview", action="store_true", help="skip network calls, use sample data")
     parser.add_argument("--readme", default="README.md")
+    parser.add_argument("--badge", default=DEFAULT_BADGE_PATH)
     args = parser.parse_args()
 
     username = os.environ.get("GH_USERNAME", "d1d2dopamine")
@@ -198,10 +184,10 @@ def main():
             return 1
         stats = fetch_live_stats(username, token)
 
+    write_streak_badge(args.badge, stats)
     update_readme(args.readme, stats)
     return 0
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
-    

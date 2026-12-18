@@ -12,21 +12,30 @@ class StatsTests(unittest.TestCase):
         self.now = datetime(2026, 10, 7, 15, 0, tzinfo=timezone.utc)
         first = self.now.date() - timedelta(days=364)
         self.days = [
-            {"date": (first + timedelta(days=i)).isoformat(),
-             "contributionCount": 1 if i in (0, 1, 2, 200, 201) else 0}
+            {
+                "date": (first + timedelta(days=i)).isoformat(),
+                "contributionCount": 1 if i in (0, 1, 2, 200, 201) else 0,
+            }
             for i in range(365)
         ]
-        self.payload = {"data": {"user": {"contributionsCollection": {
-            "contributionCalendar": {"weeks": [{"contributionDays": self.days}]}
-        }}}}
+        self.payload = {
+            "data": {
+                "user": {
+                    "contributionsCollection": {
+                        "contributionCalendar": {
+                            "weeks": [{"contributionDays": self.days}]
+                        }
+                    }
+                }
+            }
+        }
 
-    def fetch(self, payload=None, repos=None):
-        with patch.object(card, "_get", side_effect=[
-            {"public_repos": 10, "followers": 4},
-            [{"pushed_at": "2026-10-06T22:15:00Z"}] if repos is None else repos,
-        ]), patch.object(card, "_graphql", return_value=(
-            self.payload if payload is None else payload
-        )) as graphql:
+    def fetch(self, payload=None):
+        with patch.object(
+            card,
+            "_graphql",
+            return_value=self.payload if payload is None else payload,
+        ) as graphql:
             result = card.fetch_live_stats("example", "unused", now=self.now)
             return result, graphql.call_args.args[1]
 
@@ -35,8 +44,6 @@ class StatsTests(unittest.TestCase):
         self.assertEqual(variables["from"], "2025-10-08T00:00:00Z")
         self.assertEqual(variables["to"], "2026-10-07T15:00:00Z")
         self.assertEqual(result["LONGEST_STREAK"], 3)
-        self.assertEqual(result["LAST_PUSH"], "2026-10-06")
-        self.assertEqual(result["PUBLIC_REPOS"], 10)
 
     def test_days_outside_window_do_not_extend_streak(self):
         first = self.now.date() - timedelta(days=365)
@@ -44,11 +51,10 @@ class StatsTests(unittest.TestCase):
         self.days.reverse()
         self.assertEqual(self.fetch()[0]["LONGEST_STREAK"], 3)
 
-    def test_empty_repositories_and_zero_activity(self):
+    def test_zero_activity(self):
         for day in self.days:
             day["contributionCount"] = 0
-        result, _ = self.fetch(repos=[])
-        self.assertEqual(result["LAST_PUSH"], "n/a")
+        result, _ = self.fetch()
         self.assertEqual(result["LONGEST_STREAK"], 0)
 
     def test_graphql_error_is_not_zero_activity(self):
@@ -62,30 +68,47 @@ class StatsTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.fetch()
 
+    def test_render_streak_svg_matches_dark_flat_style(self):
+        svg = card.render_streak_svg(18)
+        self.assertIn('height="32"', svg)
+        self.assertIn('rx="0"', svg)
+        self.assertIn('fill="#111318"', svg)
+        self.assertIn("longest streak", svg)
+        self.assertIn(">18d<", svg)
+        with self.assertRaises(ValueError):
+            card.render_streak_svg(-1)
+
     def test_update_preserves_surrounding_readme_and_is_idempotent(self):
-        before = '<img src="./github_profile_banner_full.webp" width="85%">\n\n'
-        after = '\n\n## How I work\n\n[About](https://d1d2dopamine.is-a.dev/about.html)\n'
+        before = '<p>\n  <a href="https://gemini.google.com/"><img src="./assets/badges/gemini.svg" alt="I ♥ Google Gemini" height="32"></a>\n'
+        after = "\n</p>\n"
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "README.md"
-            path.write_text(before + card.START_MARKER + '\nold\n' + card.END_MARKER + after)
+            badge_path = Path(directory) / "assets" / "badges" / "streak.svg"
+            path.write_text(before + card.START_MARKER + "\nold\n" + card.END_MARKER + after, encoding="utf-8")
+            card.write_streak_badge(badge_path, card.sample_stats())
             card.update_readme(path, card.sample_stats())
-            updated = path.read_text()
+            updated = path.read_text(encoding="utf-8")
             self.assertEqual(updated, before + card.build_badges_line(card.sample_stats()) + after)
-            self.assertIn('last_push-', updated)
-            self.assertIn('longest_streak_%28365d%29-', updated)
+            self.assertIn("./assets/badges/streak.svg", updated)
+            self.assertNotIn("img.shields.io", updated)
+            self.assertTrue(badge_path.exists())
+            self.assertIn(">18d<", badge_path.read_text(encoding="utf-8"))
             card.update_readme(path, card.sample_stats())
-            self.assertEqual(path.read_text(), updated)
+            self.assertEqual(path.read_text(encoding="utf-8"), updated)
 
     def test_invalid_markers_leave_readme_untouched(self):
-        samples = ["no markers", card.END_MARKER + card.START_MARKER,
-                   card.START_MARKER * 2 + card.END_MARKER]
+        samples = [
+            "no markers",
+            card.END_MARKER + card.START_MARKER,
+            card.START_MARKER * 2 + card.END_MARKER,
+        ]
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "README.md"
             for source in samples:
-                path.write_text(source)
+                path.write_text(source, encoding="utf-8")
                 with self.assertRaises(ValueError):
                     card.update_readme(path, card.sample_stats())
-                self.assertEqual(path.read_text(), source)
+                self.assertEqual(path.read_text(encoding="utf-8"), source)
 
 
 if __name__ == "__main__":
