@@ -38,14 +38,14 @@
     "id": "favorite-word",
     "tier": 0,
     "desc": "My favorite word is \"add\".",
-    "body": "My favorite commit message words are:\n\n1. add (used 174 times)\n2. press (used 146 times)\n3. upload (used 105 times)\n4. files (used 101 times)\n5. via (used 101 times)",
+    "body": "My favorite commit message words are:\n\n1. add (used 175 times)\n2. press (used 146 times)\n3. upload (used 105 times)\n4. files (used 101 times)\n5. via (used 101 times)",
     "image": "https://my-badges.github.io/my-badges/favorite-word.png"
   },
   {
     "id": "fix-2",
     "tier": 1,
     "desc": "I did 2 sequential fixes.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/58e375d21eb2acfdb6de41b84c1ad6a2d34572b0\">58e375d</a>: fix(touch): run sorting on the Android input path and stop on menu changes\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/cb546a096e204edf2fb655310b522b986758f996\">cb546a0</a>: fix(android): track rolling builds by channel and require signing to publish",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/2dad087e023c74d675e529f90f587a6efb1147a3\">2dad087</a>: fix(media): omit null volume fields in MediaSessionMeta JSON encoding\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/173a3fa21203a0d80145c31c72c4b4ad688d32b8\">173a3fa</a>: fix(media): use non-null PlaybackInfo signature for API 36 onAudioInfoChanged",
     "image": "https://my-badges.github.io/my-badges/fix-2.png"
   },
   {
@@ -87,28 +87,28 @@
     "id": "sleepy-coder",
     "tier": 0,
     "desc": "I am a sleepy coder.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/4870ca3adacb2ce53cfbddb1c3345673e98875ce\">4870ca3</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/bb5511b8ca55527a297d5e3f85526422882e3ce3\">bb5511b</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/2667801355fb7038470088ac9242eae1a4629d87\">2667801</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/727d618bc085d40e1aae18035e5e1fe7fe2e598e\">727d618</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/5a20badb472b9be02c76a6c1b20c44f41ba6e7a9\">5a20bad</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/a962ab921455a942c50105e775682f593b59fca2\">a962ab9</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/436fbd38e15df279681b70cc8ef1a159246490b4\">436fbd3</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/d61b630701adf42a0c5f88643be22e3048b2a4fc\">d61b630</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/bfc7bdff7fbe642a9d014030acb40eaad40d959a\">bfc7bdf</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/2a7a7a72aa19e70e303b93dce3640d1223e725c6\">2a7a7a7</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/6dfcd737d910d5b3e4d8fa5d3fd3097ffa9f3357\">6dfcd73</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/3e73714a7804a395b51240f52ecf76ef0e64259e\">3e73714</a>",
     "image": "https://my-badges.github.io/my-badges/sleepy-coder.png"
   },
   {
     "id": "morning-commits",
     "tier": 0,
     "desc": "I commit in the morning.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/684ddb199f4f239e2d0ff184974580019d37bf26\">684ddb1</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/981709fb1428df0a9b1a1ca52c50915180d83f1b\">981709f</a>\n- <a href=\"https://github.com/d1d2dopamine/d1d2dopamine.github.io/commit/cc4cffe14f6b997a08d7ecb891ac9b5c4f415baf\">cc4cffe</a>\n- <a href=\"https://github.com/d1d2dopamine/allostatic-sprint-hypothesis/commit/59bf24287d395915f054f76f6c12967b796c57cb\">59bf242</a>\n- <a href=\"https://github.com/d1d2dopamine/allostatic-sprint-hypothesis/commit/10c06c6c92f61a923d313e8d5b1aa0c7e2434d13\">10c06c6</a>\n- <a href=\"https://github.com/d1d2dopamine/d1d2dopamine.github.io/commit/0add6cc9259047df076f34e693b127c3945d3b78\">0add6cc</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/5c6e90bfbbbd39209daa7925c3ef86fcd668cb08\">5c6e90b</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/3b3bb805123ab8562f77742593d3655987d6b863\">3b3bb80</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/fc8782b8b80de6eca6238f34234d6b6ff84e4443\">fc8782b</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/e17a1ecacb3b389a115b874606a0225d8f9eed4a\">e17a1ec</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/684ddb199f4f239e2d0ff184974580019d37bf26\">684ddb1</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/981709fb1428df0a9b1a1ca52c50915180d83f1b\">981709f</a>",
     "image": "https://my-badges.github.io/my-badges/morning-commits.png"
   },
   {
     "id": "evening-commits",
     "tier": 0,
     "desc": "I commit in the evening.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/d1d2dopamine.github.io/commit/36fea2749962f92f93267c8d41bcc4268361ae40\">36fea27</a>\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/4867d8657e1237366c14bbaefdc28bd2225a7c13\">4867d86</a>\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/ce5c8147de4283c37e0793a87df74c1de91962b4\">ce5c814</a>\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/5f6eab852fe71fb6df845c64111b6aeaf4ce68df\">5f6eab8</a>\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/d3b2ac3466f5ba0f97fd891cdf597430cd84251a\">d3b2ac3</a>\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/c831618f811dce612caf4d5a6764880ffb73cc79\">c831618</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/d6dc0e6570d7eaa34a0a25e77a60ebfbc66cda4f\">d6dc0e6</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/1ab53acdf2d767bd018f9ec13746fb0442e28a1a\">1ab53ac</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/a33d4513a838ef3f5c72d440625e0413e076f871\">a33d451</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/672978419b53f6accbea4add9687e2fca75eed2a\">6729784</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/2dad087e023c74d675e529f90f587a6efb1147a3\">2dad087</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/173a3fa21203a0d80145c31c72c4b4ad688d32b8\">173a3fa</a>",
     "image": "https://my-badges.github.io/my-badges/evening-commits.png"
   },
   {
     "id": "midnight-commits",
     "tier": 0,
     "desc": "I commit at midnight.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/vespian/commit/b706a2189e96208a2e0baa5fb8043f3b8d84878d\">b706a21</a>\n- <a href=\"https://github.com/d1d2dopamine/d1d2dopamine.github.io/commit/bcf62f5c28f929c3e32ffd7639f09630870b3eed\">bcf62f5</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/88c4afa5ef2bebaa3d29042a9d8514a0e9ed769f\">88c4afa</a>\n- <a href=\"https://github.com/d1d2dopamine/vespian/commit/b706a2189e96208a2e0baa5fb8043f3b8d84878d\">b706a21</a>\n- <a href=\"https://github.com/d1d2dopamine/d1d2dopamine.github.io/commit/bcf62f5c28f929c3e32ffd7639f09630870b3eed\">bcf62f5</a>",
     "image": "https://my-badges.github.io/my-badges/midnight-commits.png"
   }
 ]

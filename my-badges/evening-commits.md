@@ -4,12 +4,12 @@
 
 Commits:
 
-- <a href="https://github.com/d1d2dopamine/d1d2dopamine.github.io/commit/36fea2749962f92f93267c8d41bcc4268361ae40">36fea27</a>
-- <a href="https://github.com/d1d2dopamine/kyorin/commit/4867d8657e1237366c14bbaefdc28bd2225a7c13">4867d86</a>
-- <a href="https://github.com/d1d2dopamine/kyorin/commit/ce5c8147de4283c37e0793a87df74c1de91962b4">ce5c814</a>
-- <a href="https://github.com/d1d2dopamine/kyorin/commit/5f6eab852fe71fb6df845c64111b6aeaf4ce68df">5f6eab8</a>
-- <a href="https://github.com/d1d2dopamine/kyorin/commit/d3b2ac3466f5ba0f97fd891cdf597430cd84251a">d3b2ac3</a>
-- <a href="https://github.com/d1d2dopamine/kyorin/commit/c831618f811dce612caf4d5a6764880ffb73cc79">c831618</a>
+- <a href="https://github.com/d1d2dopamine/kagami/commit/d6dc0e6570d7eaa34a0a25e77a60ebfbc66cda4f">d6dc0e6</a>
+- <a href="https://github.com/d1d2dopamine/kagami/commit/1ab53acdf2d767bd018f9ec13746fb0442e28a1a">1ab53ac</a>
+- <a href="https://github.com/d1d2dopamine/kagami/commit/a33d4513a838ef3f5c72d440625e0413e076f871">a33d451</a>
+- <a href="https://github.com/d1d2dopamine/kagami/commit/672978419b53f6accbea4add9687e2fca75eed2a">6729784</a>
+- <a href="https://github.com/d1d2dopamine/kagami/commit/2dad087e023c74d675e529f90f587a6efb1147a3">2dad087</a>
+- <a href="https://github.com/d1d2dopamine/kagami/commit/173a3fa21203a0d80145c31c72c4b4ad688d32b8">173a3fa</a>
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
