@@ -38,21 +38,21 @@
     "id": "favorite-word",
     "tier": 0,
     "desc": "My favorite word is \"add\".",
-    "body": "My favorite commit message words are:\n\n1. add (used 175 times)\n2. press (used 146 times)\n3. upload (used 105 times)\n4. files (used 101 times)\n5. via (used 101 times)",
+    "body": "My favorite commit message words are:\n\n1. add (used 175 times)\n2. press (used 146 times)\n3. upload (used 107 times)\n4. via (used 102 times)\n5. files (used 101 times)",
     "image": "https://my-badges.github.io/my-badges/favorite-word.png"
   },
   {
     "id": "fix-2",
     "tier": 1,
     "desc": "I did 2 sequential fixes.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/bad3e2e2afec91510f347bc965e658be8df63595\">bad3e2e</a>: fix(notifications): 1-to-1 push-to-open matching so bursts aren't double-counted\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/81cbfeb2da6c48770e2936cff99128558a0d2f34\">81cbfeb</a>: fix(v0.17.0): read plugged extra in readBatteryPower and use PcActivityPayloadDto",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/806f0f07bd6be88be9c4bf2abad6cfd3cc84867b\">806f0f0</a>: fix(media): enable Unicode case folding (?iu) for Cyrillic video title regexes\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/20b9e0f70d79de67600f0d3611a2e163be065d0f\">20b9e0f</a>: fix(sync): capture local pcStore ref before runCatching lambda",
     "image": "https://my-badges.github.io/my-badges/fix-2.png"
   },
   {
     "id": "fix-3",
     "tier": 2,
     "desc": "I did 3 sequential fixes.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/90875c595b171fb76f0968d832a5c9c517ce390d\">90875c5</a>: fix(touch): pace inventory sorting and stop on input or state divergence\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/49f42d1293b1ef5d77b48aca43b6da5614aea58e\">49f42d1</a>: fix(android): fix Vec3 distance_squared, GameModeCommonGameExt1 import, and PanelAction::Sort match\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/808f3a7af17947bd4f7d6742650d3695f841ec70\">808f3a7</a>: fix(android): cover Page::KyorinMods in screen_id and fix Input::Swap path",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/5e5f610077aa3bb3130d67e35c2fcf317a90a008\">5e5f610</a>: fix(v0.19.3): self-heal multi-hash home Wi-Fi aliases via GPS/LAN & filter com.oplus.safecenter overlay noise\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/585294216f514647d71dba9bee057ba16e68c702\">5852942</a>: fix(v0.19.2): prevent out-of-order CI publish-main rollbacks, use commit-stamped APK assets & verify SHA-256 in updater\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/f217dd8f3ed6a4380a15980dcf3afe4e82385cad\">f217dd8</a>: fix(v0.19.1): coalesce concurrent LAN syncs, enforce 45s hard timeout & catch unexpected errors so sync never hangs",
     "image": "https://my-badges.github.io/my-badges/fix-3.png"
   },
   {
@@ -101,7 +101,7 @@
     "id": "evening-commits",
     "tier": 0,
     "desc": "I commit in the evening.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/d6dc0e6570d7eaa34a0a25e77a60ebfbc66cda4f\">d6dc0e6</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/1ab53acdf2d767bd018f9ec13746fb0442e28a1a\">1ab53ac</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/a33d4513a838ef3f5c72d440625e0413e076f871\">a33d451</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/672978419b53f6accbea4add9687e2fca75eed2a\">6729784</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/2dad087e023c74d675e529f90f587a6efb1147a3\">2dad087</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/173a3fa21203a0d80145c31c72c4b4ad688d32b8\">173a3fa</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/806f0f07bd6be88be9c4bf2abad6cfd3cc84867b\">806f0f0</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/20b9e0f70d79de67600f0d3611a2e163be065d0f\">20b9e0f</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/126d515ac6ce653219bf67b72ca2e03699e77ce2\">126d515</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/d6dc0e6570d7eaa34a0a25e77a60ebfbc66cda4f\">d6dc0e6</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/1ab53acdf2d767bd018f9ec13746fb0442e28a1a\">1ab53ac</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/a33d4513a838ef3f5c72d440625e0413e076f871\">a33d451</a>",
     "image": "https://my-badges.github.io/my-badges/evening-commits.png"
   },
   {

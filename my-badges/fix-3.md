@@ -4,9 +4,9 @@
 
 Commits:
 
-- <a href="https://github.com/d1d2dopamine/kyorin/commit/90875c595b171fb76f0968d832a5c9c517ce390d">90875c5</a>: fix(touch): pace inventory sorting and stop on input or state divergence
-- <a href="https://github.com/d1d2dopamine/kyorin/commit/49f42d1293b1ef5d77b48aca43b6da5614aea58e">49f42d1</a>: fix(android): fix Vec3 distance_squared, GameModeCommonGameExt1 import, and PanelAction::Sort match
-- <a href="https://github.com/d1d2dopamine/kyorin/commit/808f3a7af17947bd4f7d6742650d3695f841ec70">808f3a7</a>: fix(android): cover Page::KyorinMods in screen_id and fix Input::Swap path
+- <a href="https://github.com/d1d2dopamine/kagami/commit/5e5f610077aa3bb3130d67e35c2fcf317a90a008">5e5f610</a>: fix(v0.19.3): self-heal multi-hash home Wi-Fi aliases via GPS/LAN & filter com.oplus.safecenter overlay noise
+- <a href="https://github.com/d1d2dopamine/kagami/commit/585294216f514647d71dba9bee057ba16e68c702">5852942</a>: fix(v0.19.2): prevent out-of-order CI publish-main rollbacks, use commit-stamped APK assets & verify SHA-256 in updater
+- <a href="https://github.com/d1d2dopamine/kagami/commit/f217dd8f3ed6a4380a15980dcf3afe4e82385cad">f217dd8</a>: fix(v0.19.1): coalesce concurrent LAN syncs, enforce 45s hard timeout & catch unexpected errors so sync never hangs
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
