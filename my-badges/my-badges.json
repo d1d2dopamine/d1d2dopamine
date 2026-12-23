@@ -52,7 +52,7 @@
     "id": "fix-3",
     "tier": 2,
     "desc": "I did 3 sequential fixes.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/5e5f610077aa3bb3130d67e35c2fcf317a90a008\">5e5f610</a>: fix(v0.19.3): self-heal multi-hash home Wi-Fi aliases via GPS/LAN & filter com.oplus.safecenter overlay noise\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/585294216f514647d71dba9bee057ba16e68c702\">5852942</a>: fix(v0.19.2): prevent out-of-order CI publish-main rollbacks, use commit-stamped APK assets & verify SHA-256 in updater\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/f217dd8f3ed6a4380a15980dcf3afe4e82385cad\">f217dd8</a>: fix(v0.19.1): coalesce concurrent LAN syncs, enforce 45s hard timeout & catch unexpected errors so sync never hangs",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/90875c595b171fb76f0968d832a5c9c517ce390d\">90875c5</a>: fix(touch): pace inventory sorting and stop on input or state divergence\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/49f42d1293b1ef5d77b48aca43b6da5614aea58e\">49f42d1</a>: fix(android): fix Vec3 distance_squared, GameModeCommonGameExt1 import, and PanelAction::Sort match\n- <a href=\"https://github.com/d1d2dopamine/kyorin/commit/808f3a7af17947bd4f7d6742650d3695f841ec70\">808f3a7</a>: fix(android): cover Page::KyorinMods in screen_id and fix Input::Swap path",
     "image": "https://my-badges.github.io/my-badges/fix-3.png"
   },
   {
@@ -94,14 +94,14 @@
     "id": "morning-commits",
     "tier": 0,
     "desc": "I commit in the morning.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/5c6e90bfbbbd39209daa7925c3ef86fcd668cb08\">5c6e90b</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/3b3bb805123ab8562f77742593d3655987d6b863\">3b3bb80</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/fc8782b8b80de6eca6238f34234d6b6ff84e4443\">fc8782b</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/e17a1ecacb3b389a115b874606a0225d8f9eed4a\">e17a1ec</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/684ddb199f4f239e2d0ff184974580019d37bf26\">684ddb1</a>\n- <a href=\"https://github.com/d1d2dopamine/ikna/commit/981709fb1428df0a9b1a1ca52c50915180d83f1b\">981709f</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/e5e022b9ef954fc00a0f56f0f48f9467345207dd\">e5e022b</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/d59b49ce2facbfb2c47473895743f2625ffe81e4\">d59b49c</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/5c6e90bfbbbd39209daa7925c3ef86fcd668cb08\">5c6e90b</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/3b3bb805123ab8562f77742593d3655987d6b863\">3b3bb80</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/fc8782b8b80de6eca6238f34234d6b6ff84e4443\">fc8782b</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/e17a1ecacb3b389a115b874606a0225d8f9eed4a\">e17a1ec</a>",
     "image": "https://my-badges.github.io/my-badges/morning-commits.png"
   },
   {
     "id": "evening-commits",
     "tier": 0,
     "desc": "I commit in the evening.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/806f0f07bd6be88be9c4bf2abad6cfd3cc84867b\">806f0f0</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/20b9e0f70d79de67600f0d3611a2e163be065d0f\">20b9e0f</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/126d515ac6ce653219bf67b72ca2e03699e77ce2\">126d515</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/d6dc0e6570d7eaa34a0a25e77a60ebfbc66cda4f\">d6dc0e6</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/1ab53acdf2d767bd018f9ec13746fb0442e28a1a\">1ab53ac</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/a33d4513a838ef3f5c72d440625e0413e076f871\">a33d451</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/eb11897fbd2b66d45334ac63be1b8dba70bfedca\">eb11897</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/da2dafc4ca2471ec047f37aa08e0d293e7a7ccfc\">da2dafc</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/806f0f07bd6be88be9c4bf2abad6cfd3cc84867b\">806f0f0</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/20b9e0f70d79de67600f0d3611a2e163be065d0f\">20b9e0f</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/126d515ac6ce653219bf67b72ca2e03699e77ce2\">126d515</a>\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/d6dc0e6570d7eaa34a0a25e77a60ebfbc66cda4f\">d6dc0e6</a>",
     "image": "https://my-badges.github.io/my-badges/evening-commits.png"
   },
   {
@@ -110,5 +110,12 @@
     "desc": "I commit at midnight.",
     "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/88c4afa5ef2bebaa3d29042a9d8514a0e9ed769f\">88c4afa</a>\n- <a href=\"https://github.com/d1d2dopamine/vespian/commit/b706a2189e96208a2e0baa5fb8043f3b8d84878d\">b706a21</a>\n- <a href=\"https://github.com/d1d2dopamine/d1d2dopamine.github.io/commit/bcf62f5c28f929c3e32ffd7639f09630870b3eed\">bcf62f5</a>",
     "image": "https://my-badges.github.io/my-badges/midnight-commits.png"
+  },
+  {
+    "id": "fix-6",
+    "tier": 5,
+    "desc": "I did 6 sequential fixes.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/dd9ce355058648ab87a1cecc86e17259d8985e74\">dd9ce35</a>: fix(v0.20.1): decouple MediaSessionEngine from ColorOS unbound NLS, seed already-playing track elapsed time & fix checkpoint reschedule\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/e5e022b9ef954fc00a0f56f0f48f9467345207dd\">e5e022b</a>: fix(v0.20.0): omit default checkpoint flag from MediaSessionMeta JSON\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/d59b49ce2facbfb2c47473895743f2625ffe81e4\">d59b49c</a>: fix(v0.20.0): bulletproof Repeat-1 media checkpoints, auto-rebind NLS, recover lost screen sessions & instant 2-phase foreground refresh\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/5e5f610077aa3bb3130d67e35c2fcf317a90a008\">5e5f610</a>: fix(v0.19.3): self-heal multi-hash home Wi-Fi aliases via GPS/LAN & filter com.oplus.safecenter overlay noise\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/585294216f514647d71dba9bee057ba16e68c702\">5852942</a>: fix(v0.19.2): prevent out-of-order CI publish-main rollbacks, use commit-stamped APK assets & verify SHA-256 in updater\n- <a href=\"https://github.com/d1d2dopamine/kagami/commit/f217dd8f3ed6a4380a15980dcf3afe4e82385cad\">f217dd8</a>: fix(v0.19.1): coalesce concurrent LAN syncs, enforce 45s hard timeout & catch unexpected errors so sync never hangs",
+    "image": "https://my-badges.github.io/my-badges/fix-6.png"
   }
 ]
