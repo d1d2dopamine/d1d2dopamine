@@ -4,12 +4,12 @@
 
 Commits:
 
+- <a href="https://github.com/d1d2dopamine/kagami/commit/f7a4a6aaca0ef3ca4613288c1c474118a135e61c">f7a4a6a</a>
 - <a href="https://github.com/d1d2dopamine/kagami/commit/eb11897fbd2b66d45334ac63be1b8dba70bfedca">eb11897</a>
 - <a href="https://github.com/d1d2dopamine/kagami/commit/da2dafc4ca2471ec047f37aa08e0d293e7a7ccfc">da2dafc</a>
 - <a href="https://github.com/d1d2dopamine/kagami/commit/806f0f07bd6be88be9c4bf2abad6cfd3cc84867b">806f0f0</a>
 - <a href="https://github.com/d1d2dopamine/kagami/commit/20b9e0f70d79de67600f0d3611a2e163be065d0f">20b9e0f</a>
 - <a href="https://github.com/d1d2dopamine/kagami/commit/126d515ac6ce653219bf67b72ca2e03699e77ce2">126d515</a>
-- <a href="https://github.com/d1d2dopamine/kagami/commit/d6dc0e6570d7eaa34a0a25e77a60ebfbc66cda4f">d6dc0e6</a>
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
